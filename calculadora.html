@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="assets/calculadora.css">
+    
+</head>
+<body>
+    <div class="calculadora">
+        <h1>Calculadora Simple</h1>
+        
+        <div class="pantalla">
+            <input type="text" id="resultado" readonly>
+        </div>
+        
+        <div class="botones">
+            <button onclick="limpiar()" class="boton-especial">C</button>
+            <button onclick="borrar()" class="boton-especial">←</button>
+            <button onclick="agregar('/')" class="boton-operador">÷</button>
+            <button onclick="agregar('*')" class="boton-operador">×</button>
+            
+            <button onclick="agregar('7')" class="boton-numero">7</button>
+            <button onclick="agregar('8')" class="boton-numero">8</button>
+            <button onclick="agregar('9')" class="boton-numero">9</button>
+            <button onclick="agregar('-')" class="boton-operador">-</button>
+            
+            <button onclick="agregar('4')" class="boton-numero">4</button>
+            <button onclick="agregar('5')" class="boton-numero">5</button>
+            <button onclick="agregar('6')" class="boton-numero">6</button>
+            <button onclick="agregar('+')" class="boton-operador">+</button>
+            
+            <button onclick="agregar('1')" class="boton-numero">1</button>
+            <button onclick="agregar('2')" class="boton-numero">2</button>
+            <button onclick="agregar('3')" class="boton-numero">3</button>
+            <button onclick="calcular()" class="boton-igual" rowspan="2">=</button>
+            
+            <button onclick="agregar('0')" class="boton-numero boton-cero">0</button>
+            <button onclick="agregar('.')" class="boton-numero">.</button>
+        </div>
+    </div>
+    
+    <script src="assets/calculadora.js"></script>
+</body>
+</html>
